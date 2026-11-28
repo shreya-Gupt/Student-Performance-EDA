@@ -115,7 +115,7 @@ The experiment demonstrates the application of Python and machine learning techn
 
 ## 10. Author
 
-Student Shreya Gupta 
-Registration number 25BET10052 
+Student Shreya Gupta  
+Registration number 25BET10052  
 
 Course: Educational Data Mining and Learning Analytics
